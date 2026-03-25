@@ -54,7 +54,15 @@ class _HomeViewState extends ConsumerState<_HomeView> {
           loadNextPage: () {
             ref.read(nowPlayingMoviesProvider.notifier).loadNextPage();
           }
-        )
+        ),
+          MovieHorizontalListview(
+              movies: nowPlayingMovies,
+              title: 'En cines',
+              subTitle: 'Lunes 20',
+              loadNextPage: () {
+                ref.read(nowPlayingMoviesProvider.notifier).loadNextPage();
+              }
+          )
 
 
       ],
