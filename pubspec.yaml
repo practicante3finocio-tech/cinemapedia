@@ -1,0 +1,88 @@
+name: cinemapedia
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+
+  # go_router is a declarative router for Flutter that simplifies navigation and routing in your app.
+  # It provides a simple and intuitive API for defining routes, handling navigation, and managing the app's navigation stack.
+  # With go_router, you can easily create complex navigation flows, handle deep linking, and manage route parameters.
+  # It also supports features like nested navigation, route guards, and more, making it a powerful tool for building robust Flutter applications.
+  go_router: ^17.1.0
+
+  # flutter_dotenv is a package that allows you to load environment variables from a ..env file in your Flutter application.
+  flutter_dotenv: ^6.0.0
+
+  #dio is a powerful HTTP client for Dart that provides a simple and efficient way to make network requests.
+  #It supports features like interceptors, global configuration, FormData, request cancellation, file downloading, and more.
+  #With dio, you can easily handle RESTful APIs, manage request and response data, and implement error handling in your Flutter applications.
+  dio: ^5.9.2
+
+  #flutter_riverpod is a state management library for Flutter that provides a simple and efficient way to manage application state.
+  flutter_riverpod: ^3.3.1
+
+  #card_swiper is a Flutter package that provides a customizable and easy-to-use swiper widget for displaying a collection of items in a swipeable manner.
+  card_swiper: ^3.0.1
+
+  #animete_do is a Flutter package that provides a collection of pre-built animations that can be easily applied to widgets in your Flutter application.
+  animate_do: ^4.2.0
+
+  #intl is a package that provides internationalization and localization support for Dart and Flutter applications.
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - .env
